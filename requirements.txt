@@ -1,0 +1,3 @@
+msgraph-sdk
+azure-identity
+requests
